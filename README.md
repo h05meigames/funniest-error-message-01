@@ -8,9 +8,9 @@ One original single-sentence error message for an everyday human problem, writte
 [make.fun's "Funniest Error Message for Real Life Wins"](https://make.fun/bounty/u-hamsyh-funniest-error-message-for-real-life-wins-2930ba2b)
 bounty ($2, 10 paid places).
 
-> Error NAME_NOT_FOUND (0x4E414D45): you have shaken this person's hand three times and still have no idea who they are.
+> Error NAME_NOT_FOUND (0x4E414D45): you have shaken this person's hand three times and are still smiling like you know who they are.
 
-118 characters, 19 words, one sentence. The code 0x4E414D45 is "NAME" in ASCII hex — the error code itself is the thing that is missing.
+131 characters, 21 words, one sentence. The code 0x4E414D45 is "NAME" in ASCII hex — the error code itself is the thing that is missing.
 
 ## How it works
 
